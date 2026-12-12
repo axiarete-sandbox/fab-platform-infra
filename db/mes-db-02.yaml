@@ -1,0 +1,6 @@
+# database server (demo)
+name: mes-db-02
+engine: postgres-15
+vcpu: 4
+memory_gb: 32
+max_connections: 300

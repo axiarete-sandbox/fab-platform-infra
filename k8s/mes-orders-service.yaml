@@ -1,0 +1,6 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mes-orders-service
+spec:
+  replicas: 6
