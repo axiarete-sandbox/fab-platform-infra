@@ -3,4 +3,4 @@ kind: Deployment
 metadata:
   name: mes-orders-service
 spec:
-  replicas: 6
+  replicas: 6  # peak shift
